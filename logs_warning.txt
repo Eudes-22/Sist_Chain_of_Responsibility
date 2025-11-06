@@ -1,0 +1,2 @@
+[2025-11-06T11:16:10.905591500] [WARNING] Uso de memória acima do normal
+[2025-11-06T12:12:16.002185300] [WARNING] Uso de memória acima do normal
